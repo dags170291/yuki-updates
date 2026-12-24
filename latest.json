@@ -1,0 +1,10 @@
+{
+ "v": "0.27.0",
+ "needs": 1,
+ "sha256": "6161de64e54a5eebbe286a95b44aaef47591e3231048cff1ffd655ed032e678c",
+ "sig": "MEYCIQC+u1M4SlBGpWrMcWqFLrhDP0yhTO4XP2skgfH0Sf1KyAIhANM5YIK2HnScy4nO3L2jE7bKWckWf2szbyD+PSgNeaPh",
+ "notes": [
+  "Sign in with Google",
+  "Yuki updates itself"
+ ]
+}

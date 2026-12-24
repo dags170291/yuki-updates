@@ -1,17 +1,11 @@
 {
- "v": "0.28.0",
+ "v": "0.28.1",
  "needs": 2,
- "sha256": "1a3b4ac1eae89f4e2b285d46052cd1ade4e9410bdeb7da04ca736b3b64caa6b0",
- "sig": "MEUCIBIceFN4z1vlcgw2YO5ai0HtiKDV/atUzSElptzqFBFyAiEAhjTIjAD9l+nV88azFyxgvz2deNFxx1yMmIPC5MzXV3U=",
+ "sha256": "60b126850f15391874f68cfd12623a2f60a4710e8f91b7bd98fd6cd23d08b82a",
+ "sig": "MEUCIQCWJaaUFQiMWpwzrgCCnDWpaMV8/2psk0nGc2E1SA+ZBgIgWALzT/Q7vK2jA4Sz5i6YPHq5Q+KwQGDed0NiSWM9+x4=",
  "notes": [
-  "Connect Google Calendar, and add, change or delete events in Yuki",
-  "Use the calendars already on your phone, and add, change or delete events",
-  "Drag an event to another day or time, and undo it",
-  "Turn what you are typing into an event instead of a task",
-  "Join a video call from its event",
-  "Home shows your day on one line, with your dog sitting on top",
-  "Choose Yuki or Halo as the main dog, or add your own from a photo",
-  "Nobody in the yard runs backwards any more",
-  "The scene in Appearance shows again"
+  "The dog on Home is smaller, and wanders, sits, stretches and naps by herself",
+  "Tap her for a pat or a trick",
+  "Hide her from Home: hold her, or use Edit Home"
  ]
 }

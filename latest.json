@@ -1,12 +1,17 @@
 {
- "v": "0.27.2",
- "needs": 1,
- "sha256": "291cde8c447e74a82a73c1adada241f7063303f236e90b0f024e6e1244215d2d",
- "sig": "MEUCIAKP7EixZq+WvaBfoekjtPuANuTG6siVqZZ0IGWLUOKXAiEAsLXUvQWiz48ryN4oVAH2Z3yJvF2kmis5KhdzoDNIFEQ=",
+ "v": "0.28.0",
+ "needs": 2,
+ "sha256": "1a3b4ac1eae89f4e2b285d46052cd1ade4e9410bdeb7da04ca736b3b64caa6b0",
+ "sig": "MEUCIBIceFN4z1vlcgw2YO5ai0HtiKDV/atUzSElptzqFBFyAiEAhjTIjAD9l+nV88azFyxgvz2deNFxx1yMmIPC5MzXV3U=",
  "notes": [
-  "Choose the page Yuki opens on, or pick up where you left off",
-  "A change log, so you can look back at every version",
-  "A short note after an update, with a way to see what is different",
-  "A calmer, clearer Updates page"
+  "Connect Google Calendar, and add, change or delete events in Yuki",
+  "Use the calendars already on your phone, and add, change or delete events",
+  "Drag an event to another day or time, and undo it",
+  "Turn what you are typing into an event instead of a task",
+  "Join a video call from its event",
+  "Home shows your day on one line, with your dog sitting on top",
+  "Choose Yuki or Halo as the main dog, or add your own from a photo",
+  "Nobody in the yard runs backwards any more",
+  "The scene in Appearance shows again"
  ]
 }

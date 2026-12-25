@@ -1,9 +1,12 @@
 {
- "v": "0.35.1",
+ "v": "0.36.0",
  "needs": 3,
- "sha256": "fc8087c91fbffb4db6b8c090aba495a6ffbda29bf6ebf200fd090b95db21e5ce",
- "sig": "MEYCIQDWktLp+5SZ25Y0B0E+NpP6E8l77vuI1PDw9lEP1Aa2TQIhAKJBdEVs9WiQCk5GotYX4ZV054yZ4/QWKu5Xmu6xABXc",
+ "sha256": "8bc87cca9d3bbeea53c676306ffac84b1c4857e6af5272be70bc97de5562bed7",
+ "sig": "MEUCIQCUB5bt77rOM6zK5uOruEUpHbgr6OwQnF3ALi6mL7pn8wIgE2sWYvVp95HbUNCewS7/DO5UZfQT8IRZXIJ03ncpP1Q=",
  "notes": [
-  "An all-day event no longer hides the dogs in Today when you have nothing planned"
+  "Notifications have a new, simpler look, gathered into tasks, email, AI apps and Yuki",
+  "Tick a task off with its circle, like everywhere else",
+  "Swipe a notification left to clear it",
+  "Clear one group at a time, or everything from the menu at the top"
  ]
 }

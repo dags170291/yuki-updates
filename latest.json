@@ -1,12 +1,10 @@
 {
- "v": "0.39.0",
+ "v": "0.39.1",
  "needs": 3,
- "sha256": "a719a03f4e3e6e63587129fd9976ae947ffe386bb43db30668f38287df502f38",
- "sig": "MEYCIQDeIeUmXT8L2to+/zjLW0wUYs8nlii6J9IM7kuK/oCy9AIhAOyzH8xk5nOB2+Afq95Q3HDfQ3h4D/I/KblAKg9PEEAu",
+ "sha256": "cd98ba69f907f49feacd7fd1ad045c381e312f2b4dcd555d6aa0e25724fef3ca",
+ "sig": "MEUCICOtGHFT0zGN7suM8brhGX2WJc9+KBYrJGAYncEZD9xuAiEAzylr1WtQd6gXXDXgMrBy4SQgrt7zmU3b66fzX8JhHG4=",
  "notes": [
-  "Six scenes for your dogs: the yard, home, the beach, the river, the trail and the snow. The one you choose shows on Home, on a clear Today and in the game",
-  "A new scene each day, if you like surprises",
-  "The greeting is in pixel letters, with six more styles to choose from",
-  "Change both from Edit Home, from Settings under Your dogs, or by holding your dog. The game has its own button for scenes"
+  "The day on Home is part of the scene: the sun and moon are drawn like your dog, travel exactly on the path, and go down behind the trees",
+  "Light trails behind the sun, small steps lead ahead, and a task never hides under it"
  ]
 }

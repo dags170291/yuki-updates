@@ -1,12 +1,11 @@
 {
- "v": "0.34.0",
+ "v": "0.34.1",
  "needs": 3,
- "sha256": "ae1fced6dbf11f0ce57185fddf6f207c3fba17eb9d0133f3187a062065d12cd6",
- "sig": "MEUCIERbKpMaRrGYi39CMqln2dLPmd+CTBPWra9NFAm0eAxtAiEAjfaSSJqBx5LwaYaPZIFeaVuBpJkNOwzhMTSPy3DEV7k=",
+ "sha256": "af92f0b0d6a8669148763ac83528ba0df9fbf1e0ded1a84dcf9804d274ef2315",
+ "sig": "MEYCIQC87KiPuEMaIwImxEhb83kICs3VTkywls5EXpRVVrCFXgIhAP5xGWKUQqJrYUcF9pQReQoinrMaJJVA4ZI7HnJeL6Q5",
  "notes": [
-  "Adding a task from an email opens it first, so you can name it, write notes, and set a date, a reminder and how long it takes",
-  "Connected AI apps stand out, and connecting another is a few short steps with a tidy address to copy",
-  "Plan my day and Review my day are filled with your main colour",
-  "The guided tour fades out and in at each step, and no longer slides around"
+  "A small icon at the top of Home, or of the sidebar, when an update is waiting or has just arrived. Press it to see what is new",
+  "Edit Home is a pencil at the top, next to Settings",
+  "New area is in the menu beside Projects, and in the editing screen"
  ]
 }

@@ -1,13 +1,9 @@
 {
- "v": "0.32.0",
+ "v": "0.32.1",
  "needs": 3,
- "sha256": "c0938213b62d8afe7184e076c98c201de17664e7166332b1e1cacd1307d0b411",
- "sig": "MEYCIQCOlw+3sJhG9ro/fyW5YzlfWfUXTHL5kvUV38Su4ZXPxgIhAIovqnPZbiMeQs/wKU2pOcO61g3MRClDq1rKwhJn0fEz",
+ "sha256": "64330c468b8185b7424fd465e9ddb1d1be49babc6081f5ae0be877d35d709cc7",
+ "sig": "MEUCICAXovADOh5DVBIBRuiHDFmExInblYt3JF3LbgCoeihQAiEA7DY4CsrALG+oMlYE/6XNugh2BfXGHcxW9rb4/XaJIJ4=",
  "notes": [
-  "Connect Gmail by signing in with Google, under Settings, Integrations",
-  "Suggested tasks from emails that ask you for something, now on the phone too",
-  "See your inbox, search all of Gmail, and turn any email into a task",
-  "Read an email inside Yuki, and open it again from its task",
-  "Email can go on the bar at the bottom"
+  "Gmail showed an error when you had no starred or recently sent email"
  ]
 }

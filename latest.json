@@ -1,11 +1,13 @@
 {
- "v": "0.31.0",
- "needs": 2,
- "sha256": "e73ec6ed2f40063ef9e61364d735791d6c2e80d6a1ef52d65c5a29c0e178c439",
- "sig": "MEUCIQCPx5Er8rOMc3NWu9841gcm9PMTk9tBy8LItUw7J8qJowIgakaKmGihN+S55WNSzE5GvsL9xbbgz1/JKh/lg+JxK2k=",
+ "v": "0.32.0",
+ "needs": 3,
+ "sha256": "c0938213b62d8afe7184e076c98c201de17664e7166332b1e1cacd1307d0b411",
+ "sig": "MEYCIQCOlw+3sJhG9ro/fyW5YzlfWfUXTHL5kvUV38Su4ZXPxgIhAIovqnPZbiMeQs/wKU2pOcO61g3MRClDq1rKwhJn0fEz",
  "notes": [
-  "Connect Claude, ChatGPT, Gemini and others, under Settings, Integrations",
-  "Choose whether each app can only read or also make changes",
-  "See when an app last used Yuki, and disconnect it at once"
+  "Connect Gmail by signing in with Google, under Settings, Integrations",
+  "Suggested tasks from emails that ask you for something, now on the phone too",
+  "See your inbox, search all of Gmail, and turn any email into a task",
+  "Read an email inside Yuki, and open it again from its task",
+  "Email can go on the bar at the bottom"
  ]
 }

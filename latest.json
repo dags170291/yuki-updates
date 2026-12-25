@@ -1,13 +1,9 @@
 {
- "v": "0.35.0",
+ "v": "0.35.1",
  "needs": 3,
- "sha256": "6413de32d747073a7b8b26c5235718ae424c2a122eb6f67d9ed45a22617a39e6",
- "sig": "MEYCIQD38DxRBXdazQqWps1AVgfcBELAUciaJY4AalyKPpVGqAIhAOm5Svm5KRQOnLJImWtZ70aDEOfnCYtHfTwnPigOdZ+1",
+ "sha256": "fc8087c91fbffb4db6b8c090aba495a6ffbda29bf6ebf200fd090b95db21e5ce",
+ "sig": "MEYCIQDWktLp+5SZ25Y0B0E+NpP6E8l77vuI1PDw9lEP1Aa2TQIhAKJBdEVs9WiQCk5GotYX4ZV054yZ4/QWKu5Xmu6xABXc",
  "notes": [
-  "A bell at the top opens Notifications: reminders and deadlines that came up, emails that ask for something, tasks an AI app added, and news about Yuki",
-  "Deal with them right there: add the task, finish it, plan your day or update",
-  "See when Claude or another AI app adds a task for you",
-  "Choose what the bell gathers under Settings, Notifications",
-  "What you have seen follows you from the phone to the Mac, except emails, which stay on each device"
+  "An all-day event no longer hides the dogs in Today when you have nothing planned"
  ]
 }

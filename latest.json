@@ -1,15 +1,9 @@
 {
- "v": "0.33.0",
+ "v": "0.33.1",
  "needs": 3,
- "sha256": "505fcaf23cfb9326ffcbde6e4bb6a1c5bfce8b7ae2d9ba2746075c222ed94cfb",
- "sig": "MEQCIAucBgm/8fOC3GWiZmYbbgkkOnuhSDMODkCcQ7rAZe9nAiAG9Ei1IijuMqS1cdC6w036u5wiNvNM2+RShmuqDep15Q==",
+ "sha256": "85388030941c6e31d9c45e0fee0bdb86b8d105d4aa4654035d5614d41c52dc5b",
+ "sig": "MEUCIG2vmJgLYDYQoOA/2HQrJu7yB1ga3Z39bsLNuZoemsA+AiEA23sLSFSIReSeYHLt3/yTD6YjR36rPPD4HnhKuENG8fg=",
  "notes": [
-  "A guided tour that points at the real buttons and waits for you to press them, under Settings, Learn Yuki",
-  "Take one chapter at a time, and remove what you made for practice when you are done",
-  "Settings are sorted into clear pages, with one kind of switch and button everywhere",
-  "Reminders and sounds are together under Notifications, and the dogs have a page of their own",
-  "Typing a task stays quick over a very long list",
-  "Opening and closing New task, Search and Settings no longer redraws the page behind them",
-  "Importing from Todoist moved to Backup and import"
+  "The update note, messages with Undo, and the bar for selected tasks are as wide as the screen"
  ]
 }

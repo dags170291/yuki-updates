@@ -1,12 +1,15 @@
 {
- "v": "0.32.2",
+ "v": "0.33.0",
  "needs": 3,
- "sha256": "649a9d1d8491a584c432899bdb78a1c5f081964f47cbbc741aabe02f3cc1dcd4",
- "sig": "MEUCIC4TJRsJXcg70hwnv1g+EepKkJBmr57LqRh69s1EQriMAiEAhdzzIRsJpYUqmSUvKNar8ytUVW0ND1Lph4LSjwsB+5k=",
+ "sha256": "505fcaf23cfb9326ffcbde6e4bb6a1c5bfce8b7ae2d9ba2746075c222ed94cfb",
+ "sig": "MEQCIAucBgm/8fOC3GWiZmYbbgkkOnuhSDMODkCcQ7rAZe9nAiAG9Ei1IijuMqS1cdC6w036u5wiNvNM2+RShmuqDep15Q==",
  "notes": [
-  "After you add a task from an email, View takes you to it",
-  "Going back ends on the page you chose for Yuki to open on, not always Today",
-  "Closing settings or search returns you to Home if you opened them there",
-  "After half an hour away, Yuki starts again on the page you chose"
+  "A guided tour that points at the real buttons and waits for you to press them, under Settings, Learn Yuki",
+  "Take one chapter at a time, and remove what you made for practice when you are done",
+  "Settings are sorted into clear pages, with one kind of switch and button everywhere",
+  "Reminders and sounds are together under Notifications, and the dogs have a page of their own",
+  "Typing a task stays quick over a very long list",
+  "Opening and closing New task, Search and Settings no longer redraws the page behind them",
+  "Importing from Todoist moved to Backup and import"
  ]
 }

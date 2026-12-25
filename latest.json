@@ -1,11 +1,13 @@
 {
- "v": "0.34.1",
+ "v": "0.35.0",
  "needs": 3,
- "sha256": "af92f0b0d6a8669148763ac83528ba0df9fbf1e0ded1a84dcf9804d274ef2315",
- "sig": "MEYCIQC87KiPuEMaIwImxEhb83kICs3VTkywls5EXpRVVrCFXgIhAP5xGWKUQqJrYUcF9pQReQoinrMaJJVA4ZI7HnJeL6Q5",
+ "sha256": "6413de32d747073a7b8b26c5235718ae424c2a122eb6f67d9ed45a22617a39e6",
+ "sig": "MEYCIQD38DxRBXdazQqWps1AVgfcBELAUciaJY4AalyKPpVGqAIhAOm5Svm5KRQOnLJImWtZ70aDEOfnCYtHfTwnPigOdZ+1",
  "notes": [
-  "A small icon at the top of Home, or of the sidebar, when an update is waiting or has just arrived. Press it to see what is new",
-  "Edit Home is a pencil at the top, next to Settings",
-  "New area is in the menu beside Projects, and in the editing screen"
+  "A bell at the top opens Notifications: reminders and deadlines that came up, emails that ask for something, tasks an AI app added, and news about Yuki",
+  "Deal with them right there: add the task, finish it, plan your day or update",
+  "See when Claude or another AI app adds a task for you",
+  "Choose what the bell gathers under Settings, Notifications",
+  "What you have seen follows you from the phone to the Mac, except emails, which stay on each device"
  ]
 }

@@ -1,10 +1,12 @@
 {
- "v": "0.38.1",
+ "v": "0.39.0",
  "needs": 3,
- "sha256": "86cca9511b1cbb2f54c35606163840f04f68e507c1bdc91c91692ec3dd2b8649",
- "sig": "MEUCIF3oQbDqRP6zjenrB8uY9TkM696fqF8hBwfjrjfweMNIAiEA7RCmi6Ky59xZS6Hs4ctwllJhHEhB0i4wj64c3KVOJzA=",
+ "sha256": "a719a03f4e3e6e63587129fd9976ae947ffe386bb43db30668f38287df502f38",
+ "sig": "MEYCIQDeIeUmXT8L2to+/zjLW0wUYs8nlii6J9IM7kuK/oCy9AIhAOyzH8xk5nOB2+Afq95Q3HDfQ3h4D/I/KblAKg9PEEAu",
  "notes": [
-  "The sky on Home runs softly into a field of grass, and your dog stands in it instead of on a line",
-  "Tap your dog for a pat, or the ground beside her to open Today"
+  "Six scenes for your dogs: the yard, home, the beach, the river, the trail and the snow. The one you choose shows on Home, on a clear Today and in the game",
+  "A new scene each day, if you like surprises",
+  "The greeting is in pixel letters, with six more styles to choose from",
+  "Change both from Edit Home, from Settings under Your dogs, or by holding your dog. The game has its own button for scenes"
  ]
 }

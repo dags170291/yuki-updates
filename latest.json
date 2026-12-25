@@ -1,9 +1,12 @@
 {
- "v": "0.33.1",
+ "v": "0.34.0",
  "needs": 3,
- "sha256": "85388030941c6e31d9c45e0fee0bdb86b8d105d4aa4654035d5614d41c52dc5b",
- "sig": "MEUCIG2vmJgLYDYQoOA/2HQrJu7yB1ga3Z39bsLNuZoemsA+AiEA23sLSFSIReSeYHLt3/yTD6YjR36rPPD4HnhKuENG8fg=",
+ "sha256": "ae1fced6dbf11f0ce57185fddf6f207c3fba17eb9d0133f3187a062065d12cd6",
+ "sig": "MEUCIERbKpMaRrGYi39CMqln2dLPmd+CTBPWra9NFAm0eAxtAiEAjfaSSJqBx5LwaYaPZIFeaVuBpJkNOwzhMTSPy3DEV7k=",
  "notes": [
-  "The update note, messages with Undo, and the bar for selected tasks are as wide as the screen"
+  "Adding a task from an email opens it first, so you can name it, write notes, and set a date, a reminder and how long it takes",
+  "Connected AI apps stand out, and connecting another is a few short steps with a tidy address to copy",
+  "Plan my day and Review my day are filled with your main colour",
+  "The guided tour fades out and in at each step, and no longer slides around"
  ]
 }

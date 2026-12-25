@@ -1,11 +1,15 @@
 {
- "v": "0.36.1",
+ "v": "0.37.0",
  "needs": 3,
- "sha256": "d5796c51d8ce7f762c51b5b1e874d8757d4278ec065dd111ea61fe45c6940845",
- "sig": "MEUCIFLK/huK9bP3XugRbvBZfWqvG304p4s8OHtWsooc//0zAiEAsKaGTWZGOsWbEGe8U2H5NOjRiEfh0bbJI+9GSWQzvMo=",
+ "sha256": "cafa0893450cf9a618b0dedb95bce4f22e40b12aac901c3abb37f4b4482eaa32",
+ "sig": "MEYCIQDPI4HxevF1pPlMXVmueMoz83DgvyCfueiwd/J8FblvLQIhAOhgrcMnbQzMOOx4DPngObqVVVeZLJQu7fpyAxPfmtYs",
  "notes": [
-  "The date picker has a Time row: tap an hour and the minutes, or type a time like 10:47",
-  "Choose the day and the time together, both when adding a task and when changing one",
-  "Time and Clear date stay in sight below the calendar"
+  "Home opens on the sky as it is now, with your day as the path the sun takes. Each dot is a task with a time",
+  "Home is quieter: clear groups with space between them, and nothing that is already on the bar below",
+  "A task shows only what it has. Date, deadline, priority and More are on one bar, next to the button that finishes it",
+  "Under More, change several things in one line, like “friday 3pm @client”",
+  "Links in tasks, notes and subtasks can be pressed. Hold one, or right-click it, to copy it",
+  "Settings and Edit Home are behind your picture at the top",
+  "Projects come before the Logbook, unless you chose your own order"
  ]
 }

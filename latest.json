@@ -1,14 +1,13 @@
 {
- "v": "0.30.0",
+ "v": "0.30.1",
  "needs": 2,
- "sha256": "513e36140f4d7bc54ea6f22918163eda9f63dfea11a41c48f9e6a6c3a0610fd4",
- "sig": "MEUCIEviAlLv4nuO0oHX9X0SdYyLbKKdVova0bHGdh/ryJAxAiEArF3kLx+EScNP4RQDWiF8t1DdNoAOkFv3TvB0KlUBgRw=",
+ "sha256": "9f1521864fbfa1724c14f45f13b683de8c4d4a4c05f816720c54aacdc7db93e8",
+ "sig": "MEUCIQDk4DyuhvG0U2Kic0xDaH67i/CR0vq7VQfDF4l75pnrbAIgadXeMXKFRewL0KKWjT8d2cCIxhaA/KvHo8WDKzAr9aE=",
  "notes": [
-  "Plan my day now sits at the top of Today",
-  "Review my day: see what got done and move what is left, from the evening on",
-  "Daily reminders to plan and to review, at the times you choose",
-  "A small note in the corner when an update is ready",
-  "Your dog falls asleep now and then, on Home and in the yard, and friends nap together",
-  "Grass for her on Home"
+  "The plan and review card fits a narrow window",
+  "Plan and review from Home too",
+  "Review stays within reach after you close it",
+  "The Play button is always on the right",
+  "Yuki looks for updates sooner when you come back to it"
  ]
 }

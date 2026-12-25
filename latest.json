@@ -1,16 +1,10 @@
 {
- "v": "0.38.0",
+ "v": "0.38.1",
  "needs": 3,
- "sha256": "a96ddd9ebc907f7b3abd34c2665ef36fc3a86fbc72f568c4d7251e5bf98ecf1e",
- "sig": "MEUCIQCfSWrRaypBk9S5/M8bDWaUJvskTcdUf5ecWC6Cj6XTMAIgHJoraozD9QjZUSUpsE3wRvXNqzbXQ1eAaQ8P2tDSrlA=",
+ "sha256": "86cca9511b1cbb2f54c35606163840f04f68e507c1bdc91c91692ec3dd2b8649",
+ "sig": "MEUCIF3oQbDqRP6zjenrB8uY9TkM696fqF8hBwfjrjfweMNIAiEA7RCmi6Ky59xZS6Hs4ctwllJhHEhB0i4wj64c3KVOJzA=",
  "notes": [
-  "Notes inside notes. Add one under any note, or drop one card on another, and a note can be in several places",
-  "Type [[ to link to another note, or to start one. Each note shows who links to it, and links follow when a note gets a new name",
-  "Full Markdown: tables, numbered lists, quotes, highlights, blocks of code, pictures from the web, footnotes and more, shown as you write",
-  "Link a task to a note from the task, or add tasks under a note",
-  "The plus under a note lists everything it can hold",
-  "Links in notes open with one press",
-  "On Home the sky melts into the ground and the page, with a real sun, sunset and moon on the path",
-  "On a clear day the dogs are at the top of Today, with adding a task right below"
+  "The sky on Home runs softly into a field of grass, and your dog stands in it instead of on a line",
+  "Tap your dog for a pat, or the ground beside her to open Today"
  ]
 }

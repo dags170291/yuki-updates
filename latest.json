@@ -1,15 +1,16 @@
 {
- "v": "0.37.0",
+ "v": "0.38.0",
  "needs": 3,
- "sha256": "cafa0893450cf9a618b0dedb95bce4f22e40b12aac901c3abb37f4b4482eaa32",
- "sig": "MEYCIQDPI4HxevF1pPlMXVmueMoz83DgvyCfueiwd/J8FblvLQIhAOhgrcMnbQzMOOx4DPngObqVVVeZLJQu7fpyAxPfmtYs",
+ "sha256": "a96ddd9ebc907f7b3abd34c2665ef36fc3a86fbc72f568c4d7251e5bf98ecf1e",
+ "sig": "MEUCIQCfSWrRaypBk9S5/M8bDWaUJvskTcdUf5ecWC6Cj6XTMAIgHJoraozD9QjZUSUpsE3wRvXNqzbXQ1eAaQ8P2tDSrlA=",
  "notes": [
-  "Home opens on the sky as it is now, with your day as the path the sun takes. Each dot is a task with a time",
-  "Home is quieter: clear groups with space between them, and nothing that is already on the bar below",
-  "A task shows only what it has. Date, deadline, priority and More are on one bar, next to the button that finishes it",
-  "Under More, change several things in one line, like “friday 3pm @client”",
-  "Links in tasks, notes and subtasks can be pressed. Hold one, or right-click it, to copy it",
-  "Settings and Edit Home are behind your picture at the top",
-  "Projects come before the Logbook, unless you chose your own order"
+  "Notes inside notes. Add one under any note, or drop one card on another, and a note can be in several places",
+  "Type [[ to link to another note, or to start one. Each note shows who links to it, and links follow when a note gets a new name",
+  "Full Markdown: tables, numbered lists, quotes, highlights, blocks of code, pictures from the web, footnotes and more, shown as you write",
+  "Link a task to a note from the task, or add tasks under a note",
+  "The plus under a note lists everything it can hold",
+  "Links in notes open with one press",
+  "On Home the sky melts into the ground and the page, with a real sun, sunset and moon on the path",
+  "On a clear day the dogs are at the top of Today, with adding a task right below"
  ]
 }

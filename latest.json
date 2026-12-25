@@ -1,13 +1,14 @@
 {
- "v": "0.29.0",
+ "v": "0.30.0",
  "needs": 2,
- "sha256": "27a73f2e23b66b942b661ca3da3b90c8b192279142d15b9333a390d5d4269ecf",
- "sig": "MEUCIQDMvaKdES6Kf3D4/KYEgN+O2621MQTs5CipXOfNCKbwxwIgQB0StIAcZAc+AECGa0vwQn+ixPn+JWI0ZVrK2fo7ce4=",
+ "sha256": "513e36140f4d7bc54ea6f22918163eda9f63dfea11a41c48f9e6a6c3a0610fd4",
+ "sig": "MEUCIEviAlLv4nuO0oHX9X0SdYyLbKKdVova0bHGdh/ryJAxAiEArF3kLx+EScNP4RQDWiF8t1DdNoAOkFv3TvB0KlUBgRw=",
  "notes": [
-  "Plan my day: put your tasks into the free hours between your events",
-  "Fit them in places everything for you, and nothing changes until you set the day",
-  "Say how long a task takes, like “for 45 min” or “for an hour”",
-  "Longer tasks take up their real length in the timeline and calendar",
-  "A treat that lands under a dog no longer goes uneaten"
+  "Plan my day now sits at the top of Today",
+  "Review my day: see what got done and move what is left, from the evening on",
+  "Daily reminders to plan and to review, at the times you choose",
+  "A small note in the corner when an update is ready",
+  "Your dog falls asleep now and then, on Home and in the yard, and friends nap together",
+  "Grass for her on Home"
  ]
 }

@@ -1,9 +1,12 @@
 {
- "v": "0.32.1",
+ "v": "0.32.2",
  "needs": 3,
- "sha256": "64330c468b8185b7424fd465e9ddb1d1be49babc6081f5ae0be877d35d709cc7",
- "sig": "MEUCICAXovADOh5DVBIBRuiHDFmExInblYt3JF3LbgCoeihQAiEA7DY4CsrALG+oMlYE/6XNugh2BfXGHcxW9rb4/XaJIJ4=",
+ "sha256": "649a9d1d8491a584c432899bdb78a1c5f081964f47cbbc741aabe02f3cc1dcd4",
+ "sig": "MEUCIC4TJRsJXcg70hwnv1g+EepKkJBmr57LqRh69s1EQriMAiEAhdzzIRsJpYUqmSUvKNar8ytUVW0ND1Lph4LSjwsB+5k=",
  "notes": [
-  "Gmail showed an error when you had no starred or recently sent email"
+  "After you add a task from an email, View takes you to it",
+  "Going back ends on the page you chose for Yuki to open on, not always Today",
+  "Closing settings or search returns you to Home if you opened them there",
+  "After half an hour away, Yuki starts again on the page you chose"
  ]
 }

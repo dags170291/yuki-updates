@@ -1,10 +1,14 @@
 {
- "v": "0.39.1",
+ "v": "0.40.0",
  "needs": 3,
- "sha256": "cd98ba69f907f49feacd7fd1ad045c381e312f2b4dcd555d6aa0e25724fef3ca",
- "sig": "MEUCICOtGHFT0zGN7suM8brhGX2WJc9+KBYrJGAYncEZD9xuAiEAzylr1WtQd6gXXDXgMrBy4SQgrt7zmU3b66fzX8JhHG4=",
+ "sha256": "e272983456b65838e50ad41bf9b239d46d9c9ec892ea062e0ccbfc6199f1363a",
+ "sig": "MEYCIQDMX9NENRp/tdr0Nsta5qefT8MuWy6QfvgMxu2/eSWKhgIhAM3l6hb2C1rMjZl2lQLUlrzNN53rpyIsbkgtgJ4uXhI+",
  "notes": [
-  "The day on Home is part of the scene: the sun and moon are drawn like your dog, travel exactly on the path, and go down behind the trees",
-  "Light trails behind the sun, small steps lead ahead, and a task never hides under it"
+  "Turn a task into a heading: a name over its tasks, with nothing to tick and no date. Hold the task, or press H on the Mac",
+  "Tasks under a heading count as tasks of their own, and leave the list when they are done",
+  "Fold a heading away with its arrow, or add a task under it with its plus",
+  "Headings from Todoist arrive as headings",
+  "Tasks heads the list on Home when it is the only one at the top",
+  "A new habit asks in plain words when it is done, and its days line up"
  ]
 }

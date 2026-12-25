@@ -1,0 +1,41 @@
+/* The page where you let an AI app into Yuki. It talks to Yuki's own database and to nobody else, and forgets the sign-in as soon as you have answered. */
+(() => {
+  'use strict'
+  const AT = 'https://gipdhksyszhagtkfxbdc.supabase.co', KEY = 'sb_publishable_7h2rahFQsc8Jo6JpfcXfJQ_521Ye5eJ', MCP = AT + '/functions/v1/mcp', box = document.getElementById('box'), store = window.sessionStorage
+  // inside another page it could be made to look like something else
+  if (window.top !== window.self) { box.textContent = 'Open this page in its own window.'; return }
+  const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e }
+  const show = (title, ...kids) => { const i = el('img', { src: '../site/icon.svg', alt: '', width: 64, height: 64 }), h = el('h1', { textContent: title, tabIndex: -1 }); box.replaceChildren(i, h, ...kids); document.title = title; h.focus({ preventScroll: true }) }
+  const p = (...k) => el('p', {}, ...k), b = (t) => el('b', { textContent: t }), rand = (n) => btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(n)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')
+  const api = async (path, body, token) => { const r = await fetch(AT + path, { method: body ? 'POST' : 'GET', headers: { apikey: KEY, 'Content-Type': 'application/json', ...(token ? { Authorization: 'Bearer ' + token } : {}) }, ...(body ? { body: JSON.stringify(body) } : {}), credentials: 'omit', cache: 'no-store' }); const x = await r.json().catch(() => ({})); if (!r.ok) throw Object.assign(new Error(x.msg || x.message || x.error_description || 'Error ' + r.status), { status: r.status, code: x.error_code || x.code }); return x }
+  const q = new URLSearchParams(location.search), id = q.get('authorization_id') || store.getItem('yuki-asked'); let session = null
+  if (q.get('authorization_id')) store.setItem('yuki-asked', q.get('authorization_id'))
+  const lost = 'Yuki could not be reached. Check your connection and try again.', again = () => el('div', { className: 'acts' }, el('button', { className: 'main', textContent: 'Try again', onclick: () => location.reload() }))
+  const over = (why) => { store.clear(); show('Start again from the app', p(why)) }
+  async function signIn(note) {
+    const say = el('p', { className: 'bad', textContent: note || '' }); say.setAttribute('role', 'alert')
+    const g = el('button', { className: 'main', textContent: 'Continue with Google', type: 'button', onclick: async () => { const v = rand(48), d = new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(v))); store.setItem('yuki-proof', v); location.assign(AT + '/auth/v1/authorize?' + new URLSearchParams({ provider: 'google', redirect_to: location.origin + location.pathname, code_challenge: btoa(String.fromCharCode(...d)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''), code_challenge_method: 's256', prompt: 'select_account' })) } })
+    const mail = el('input', { type: 'email', placeholder: 'Email', autocomplete: 'username', required: true, ariaLabel: 'Email' }), pass = el('input', { type: 'password', placeholder: 'Password', autocomplete: 'current-password', required: true, ariaLabel: 'Password' }), go = el('button', { textContent: 'Sign in' })
+    const f = el('form', { onsubmit: async (e) => { e.preventDefault(); go.disabled = true; say.textContent = ''; try { session = await api('/auth/v1/token?grant_type=password', { email: mail.value.trim(), password: pass.value }); pass.value = ''; await ask() } catch (x) { go.disabled = false; say.textContent = x.code === 'invalid_credentials' ? 'That email and password do not match.' : x.status === 429 ? 'Too many tries. Wait a minute.' : x.status ? x.message : lost } } }, mail, pass, go)
+    show('Sign in to Yuki', p('An app wants to connect to your tasks. Use the same account as in Yuki, and you decide on the next page.'), say, el('div', { className: 'acts' }, g), el('p', { className: 'or', textContent: 'Or use your password' }), f)
+  }
+  async function ask() {
+    let x; try { x = await api('/auth/v1/oauth/authorizations/' + encodeURIComponent(id), null, session.access_token) } catch (e) { return e.status ? over('This request is no longer valid. It lasts ten minutes and works once.') : show('No connection', p(lost), again()) }
+    if (!x.client && x.redirect_url) return leave(x.redirect_url)
+    const name = String(x.client?.name || 'An app').slice(0, 80); let host = ''; try { const u = new URL(x.redirect_uri || x.redirect_url || ''); host = /^https?:$/.test(u.protocol) ? u.hostname : u.protocol.replace(':', '') } catch { /* shown as unknown */ }
+    const pick = (v, t, s, on) => { const i = el('input', { type: 'radio', name: 'may', value: v, checked: on }); return el('label', { className: 'pick' }, i, el('span', {}, b(t), el('small', { textContent: s }))) }
+    const say = el('p', { className: 'bad' }), set = el('fieldset', {}, el('legend', { textContent: 'What may it do?' }), pick('write', 'Read and change', 'See your tasks and notes, add new ones, change them and move tasks to the Trash. It can never delete for good.', true), pick('read', 'Only read', 'See your tasks and notes, and nothing else.', false)); say.setAttribute('role', 'alert')
+    const yes = el('button', { className: 'main', textContent: 'Allow' }), nope = el('button', { textContent: 'Cancel' }), acts = el('div', { className: 'acts' }, yes, nope)
+    const answer = async (ok) => { yes.disabled = nope.disabled = true; say.textContent = ''; try { if (ok) await api('/rest/v1/rpc/agent_allow', { client: x.client.id, called: name, writing: set.querySelector(':checked').value === 'write' }, session.access_token).catch((e) => { if (e.status !== 406) throw e }); const r = await api('/auth/v1/oauth/authorizations/' + encodeURIComponent(id) + '/consent', { action: ok ? 'approve' : 'deny' }, session.access_token); leave(r.redirect_url) } catch (e) { yes.disabled = nope.disabled = false; say.textContent = e.status ? 'That did not work: ' + e.message : lost } }
+    yes.onclick = () => answer(true); nope.onclick = () => answer(false)
+    show(`Let ${name} use Yuki?`, p('It will be sent back to ', b(host || 'an unknown address'), '. Only go on if you started this yourself in that app.'), p('Signed in as ', b(x.user?.email || session.user?.email || 'you'), '.'), set, p('What it reads is handled by the company behind it, under its own privacy policy. You can disconnect it in Yuki under Settings, Integrations.'), say, acts)
+  }
+  async function leave(to) { let u; try { u = new URL(to) } catch { return over('The app did not say where to go back to.') } if (/^(javascript|data|vbscript|blob|file):$/i.test(u.protocol)) return over('The app gave an address that is not safe.'); const t = session?.access_token; store.clear(); session = null; show('Going back to the app', p('You can close this page if nothing happens.')); if (t) fetch(AT + '/auth/v1/logout?scope=local', { method: 'POST', headers: { apikey: KEY, Authorization: 'Bearer ' + t }, keepalive: true }).catch(() => {}); location.replace(u.href) }
+  (async () => {
+    const code = q.get('code'), proof = store.getItem('yuki-proof'), err = q.get('error_description') || q.get('error'); if (code || err) history.replaceState(null, '', location.pathname)
+    if (!id) { const c = el('button', { className: 'main', textContent: 'Copy the address', onclick: () => navigator.clipboard.writeText(MCP).then(() => { c.textContent = 'Copied' }) }); return show('Connect an AI app to Yuki', p('Claude, ChatGPT, Gemini and other apps can work with your tasks. Add this address to one of them as a custom connector or MCP server. It brings you back here to sign in and choose what it may do.'), p(el('code', { textContent: MCP })), el('div', { className: 'acts' }, c)) }
+    if (err) return signIn(/signup|not allowed/i.test(err) ? 'That Google account is not the one Yuki knows. Choose the one with the same email address.' : 'Google sign-in did not finish. Try again.')
+    if (code && proof) { store.removeItem('yuki-proof'); try { session = await api('/auth/v1/token?grant_type=pkce', { auth_code: code, code_verifier: proof }); return ask() } catch (e) { return signIn(e.status ? 'Google sign-in did not finish. Try again.' : lost) } }
+    signIn()
+  })()
+})()

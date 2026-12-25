@@ -1,14 +1,10 @@
 {
- "v": "0.40.0",
+ "v": "0.40.1",
  "needs": 3,
- "sha256": "e272983456b65838e50ad41bf9b239d46d9c9ec892ea062e0ccbfc6199f1363a",
- "sig": "MEYCIQDMX9NENRp/tdr0Nsta5qefT8MuWy6QfvgMxu2/eSWKhgIhAM3l6hb2C1rMjZl2lQLUlrzNN53rpyIsbkgtgJ4uXhI+",
+ "sha256": "124fe4c4ff7058ae622cf5be2ddd534a14c9172e8d7f5885fb2705b3fafd2d8a",
+ "sig": "MEQCID4+v+1+O2shL1DOUKa7g++EpR0Dkza9J919stGr2+5XAiBg1mqeyNkdF6Ph1SfxHV7QahCWBWUy+gFY8Ke1MemzPg==",
  "notes": [
-  "Turn a task into a heading: a name over its tasks, with nothing to tick and no date. Hold the task, or press H on the Mac",
-  "Tasks under a heading count as tasks of their own, and leave the list when they are done",
-  "Fold a heading away with its arrow, or add a task under it with its plus",
-  "Headings from Todoist arrive as headings",
-  "Tasks heads the list on Home when it is the only one at the top",
-  "A new habit asks in plain words when it is done, and its days line up"
+  "Hold a task for Today, Tomorrow, Date and Priority side by side, and only a few things under them. The rest is on the task itself",
+  "The menus of notes, projects and your picture are shorter too"
  ]
 }

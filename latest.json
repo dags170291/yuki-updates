@@ -1,12 +1,11 @@
 {
- "v": "0.36.0",
+ "v": "0.36.1",
  "needs": 3,
- "sha256": "8bc87cca9d3bbeea53c676306ffac84b1c4857e6af5272be70bc97de5562bed7",
- "sig": "MEUCIQCUB5bt77rOM6zK5uOruEUpHbgr6OwQnF3ALi6mL7pn8wIgE2sWYvVp95HbUNCewS7/DO5UZfQT8IRZXIJ03ncpP1Q=",
+ "sha256": "d5796c51d8ce7f762c51b5b1e874d8757d4278ec065dd111ea61fe45c6940845",
+ "sig": "MEUCIFLK/huK9bP3XugRbvBZfWqvG304p4s8OHtWsooc//0zAiEAsKaGTWZGOsWbEGe8U2H5NOjRiEfh0bbJI+9GSWQzvMo=",
  "notes": [
-  "Notifications have a new, simpler look, gathered into tasks, email, AI apps and Yuki",
-  "Tick a task off with its circle, like everywhere else",
-  "Swipe a notification left to clear it",
-  "Clear one group at a time, or everything from the menu at the top"
+  "The date picker has a Time row: tap an hour and the minutes, or type a time like 10:47",
+  "Choose the day and the time together, both when adding a task and when changing one",
+  "Time and Clear date stay in sight below the calendar"
  ]
 }

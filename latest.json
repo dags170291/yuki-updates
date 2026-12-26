@@ -1,13 +1,18 @@
 {
- "v": "0.41.0",
+ "v": "0.42.0",
  "needs": 3,
- "sha256": "40cc5cfdb7636aae1c2063fa7139e6492e1765fd6ef3a6999ace40a6c30712da",
- "sig": "MEYCIQDw0qrVAzfVx7VVl+KlVwA61o5qY+yY61qmFskaoBZ4hwIhAIlBLgDEMgdtOH8XfIzyBHMU5+VfRR9+P5MJKZfb43j/",
+ "sha256": "486066eefb749d73f91a0d135fef365e6fd3f12b5e5bb8f13f2c6fc4ccc2542b",
+ "sig": "MEQCID+Pw9CU2z2pMQGhfAjzulTYjIMVfvDFE2gowoA4coTjAiBCZdvoOX6SCHp+W+4N3yNz9fgkUKwGC8bBs/nczQP0ng==",
  "notes": [
-  "Start with # and the line becomes a heading as you type. Add it, and the box stays open for the first task under it",
-  "Put # in front of a task you already have to turn it into a heading",
-  "Projects have a sign of their own now: type +Teaching instead of #Teaching. # is only for headings",
-  "Filters you saved with # keep working",
-  "A task no longer slides sideways a little"
+  "See your linked notes as a map, beside Cards, List and By day. Notes with more links are bigger, and a thick line means one note is inside another",
+  "Tap a note on the map to bring what it is linked to closer, and tap again to open it",
+  "Point at a note on the map to light what it is linked to, click to open it, or walk between notes with the arrow keys",
+  "Change your password in Settings, under Account and sync. The app itself has to be 0.42 or newer for this",
+  "A photo you remove, or whose note you empty from the Trash, is now deleted online too, about an hour later. This also needs the 0.42 app",
+  "Upcoming is calmer: each day has a small plus beside its date",
+  "Lists of notes show the words of a table, not its marks",
+  "Buttons that choose between a few things look the same everywhere, and small ones are easier to tap",
+  "On narrow phones, titles, the bar and buttons no longer run into each other or off the edge",
+  "Opening a note no longer shows the brackets round a link until you write there"
  ]
 }

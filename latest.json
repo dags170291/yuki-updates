@@ -1,10 +1,12 @@
 {
- "v": "0.45.1",
+ "v": "0.46.0",
  "needs": 3,
- "sha256": "01f6495f7a5d47af6b3e85558ee03523b44d7fc99869aba64f6e36594b97a92d",
- "sig": "MEQCIF4dApTWGPf1Pp+LUCmY28cbh2qyeBAp/ak85WcSqdWcAiA0CyWt8rTKn03wcDKqipCfs/fsl3FBVO4fvsMJi2qVYQ==",
+ "sha256": "f9bc37a1a2e5ac5e37f071f6a4df312dda53ce43ce14f6c9121934b8f78033ce",
+ "sig": "MEUCIESG6aKjLywoRmXdtZYc1CwNh09ssZXU4s1aLUuScf7CAiEAhghPTMYNWQwzh+3KY6v6p7eZqPjl+il2C1IQUC6IUuU=",
  "notes": [
-  "Improved in Home: Icons for headings. Projects, Filters and Tags have an icon like your areas do, and every name on Home lines up",
-  "Improved in Home: Lists under their heading. Projects, filters and tags stand one step in, so you can see what belongs where"
+  "New in Home: Tasks widget. Today, Upcoming, your Inbox or any project on your home screen. Tick things off without opening Yuki, in any size and in the colours of your wallpaper. It needs the newest Yuki app, installed once by hand",
+  "New in Notes: Notes widget. Your latest notes with the pinned ones on top, or one notebook. The pencil starts a new one",
+  "New in Account and sync: Forgot password. Ask for a link by email from the sign-in screen, and choose a new password in any browser",
+  "Improved in AI apps: Headings and archived notes. Claude and other AI apps see the headings inside a project and can put tasks under them. Notes you put away stay out of their lists"
  ]
 }

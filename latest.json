@@ -1,10 +1,10 @@
 {
- "v": "0.40.1",
+ "v": "0.40.2",
  "needs": 3,
- "sha256": "124fe4c4ff7058ae622cf5be2ddd534a14c9172e8d7f5885fb2705b3fafd2d8a",
- "sig": "MEQCID4+v+1+O2shL1DOUKa7g++EpR0Dkza9J919stGr2+5XAiBg1mqeyNkdF6Ph1SfxHV7QahCWBWUy+gFY8Ke1MemzPg==",
+ "sha256": "5805be7debbc26b235defc55c56313ccd086cea406e2863bc712b85770f18cdc",
+ "sig": "MEUCIQCD8SSOcldBGbKnhPYgfTUI3zpm77XAzXA4tZV5bVY4+QIgfq9DWfbn2mKktcmUKwvSktR1cOAi9p7/vxN7E+p45TM=",
  "notes": [
-  "Hold a task for Today, Tomorrow, Date and Priority side by side, and only a few things under them. The rest is on the task itself",
-  "The menus of notes, projects and your picture are shorter too"
+  "The sidebar, tips, menus and the list of shortcuts all show the same shortcut for an action, such as ⌘F for Search",
+  "Where an action has more than one, the list says “or” between them, with the main one first"
  ]
 }

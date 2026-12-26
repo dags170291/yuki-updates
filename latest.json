@@ -1,14 +1,26 @@
 {
- "v": "0.43.0",
+ "v": "0.44.0",
  "needs": 3,
- "sha256": "73747a684354b9d2af79c083e5345d626c26ba9843fb9bec8bd7dbf997d63225",
- "sig": "MEUCIQDU5GFECFJVwxdP0oSAz4jrxBBck61o4uxNWtMvX4f4XQIgEfFQphzgQ7DOw68teMuZuLztokdLE8P9NBr/KiQq+lo=",
+ "sha256": "d4ec7052aa4e7e7007e524704264f257e1d914b77ce64fe3cfa512701a49b060",
+ "sig": "MEYCIQD2IVy4PxkEZ6TXYJyxFKBFSeRwCO0kHtPPzI1sgT+EMQIhAPoF+d+ydrJdXHNlk5fSE3OaWoeTw+yF6FARWnif5Hkn",
  "notes": [
-  "Manage tags: rename, join or delete a tag on every task and note at once. Hold or right-click a tag, or choose Edit beside the tags in Notes",
-  "Archive a note from its menu to take it out of your lists and keep it. A search still finds it",
-  "Yuki on Home knows the time and how your day is going. By day she is up and has visitors, she waits with you before something starts, plays when all is done, and sleeps at night",
-  "Tap the ground on Home to throw the ball",
-  "Only the sun and its path open Today. A tap beside them no longer does",
-  "One button in Notes for how they are shown, with the size of the cards inside it"
+  "Every page now has the same top: the name, one button for how it is shown, and one for everything else, always in the same place and size",
+  "Home, Page and Tasks of a project are tabs under its name, and nothing moves when you switch",
+  "One edge down every page, sheet and menu, so names, tasks, lines and buttons all line up",
+  "The big button adds a goal in Goals and a habit in Habits",
+  "Page styles: give a note a cover, lettering, paper and colour, or wear a ready style in one press. Save your own look and use it on any note, or for every new one",
+  "A project can be one page: words, headings, pictures and tasks together. Open Page at the top of a project. Every line to tick there is a task of the project",
+  "Another note alone on a line shows as a card in the text, and photos stand where you put them",
+  "Move lines: drag the handle beside a line on the Mac, or use Move lines under a note on the phone",
+  "Fold headings away, and put words in a box that stands out by starting the line with ! and a space",
+  "Today’s note has the day beside it, with your events and tasks, and the week on top",
+  "Spin the hour and the minutes to pick a time, in the same place as the date",
+  "Choosing a date no longer closes the picker, so the time can follow. Done closes it",
+  "What a task has is written smaller under its name",
+  "Areas on Home carry their own sign and the word Area, so they stand apart from projects",
+  "Writing on the line just above a table no longer stops the note",
+  "The dot on the Home button sits on its icon",
+  "Home no longer scrolls behind the clock and the battery",
+  "After you delete a note or a project, going back leads out again instead of round in circles"
  ]
 }

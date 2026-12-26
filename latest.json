@@ -1,12 +1,23 @@
 {
- "v": "0.47.0",
+ "v": "0.48.0",
  "needs": 3,
- "sha256": "5ac2508fec2060b9ab79351fd649ce250d7a8aba37335e79589c250fb545cc19",
- "sig": "MEYCIQDyJO6xOAMQC+YA0oQejmJDdwKGWhCfUrvuZPoGVBAgPgIhAKV4WspCVJOf0wzV6SZ7pRgKphJJExsZsgHChX3uZVx3",
+ "sha256": "9fe63b4ace41b05ab6d839117a3e2130b663397ca5f6b97e4bc8de2c75cbfa91",
+ "sig": "MEYCIQDloDoRYPdEzIgCZNx44uLkYcQmENuygxZC6+K/uKtVCAIhALKiAXy1ihIRwIFiiasbLOMTKKYEDM/AqgZWYuukyorL",
  "notes": [
-  "New in Your dogs: Find the bone. A small game as a widget. Tap a spot, and Yuki or Halo runs over and sniffs out how near the bone is. The sky and the hills take the colours of your wallpaper",
-  "New in Home: Edit your widgets. Hold a widget and press the pencil. Choose light, dark or system, titles only or more, and small, medium or large. Notes can be a grid or a list. You see the result before you save",
-  "New in Home: Widgets on the Mac. Tasks and Notes on your desktop, in four sizes, with circles you can tick. They need the newest Yuki app, installed once by hand",
-  "Fixed in Notes: Cards in the notes widget. They now fit the size you give the widget, so none is cut off"
+  "New in Settings: Search settings. Type what you are after in Settings, in the command menu or in Search, and Yuki opens the page and points at the row",
+  "New in Settings: Tags have a page. Rename, join and delete tags under Settings, Tags",
+  "New in Tasks: Repeat in the date picker. A Repeat row under the time, with the usual choices for that day. You can also type it, such as repeat first Sunday of every month",
+  "New in Tasks: Sort and group by heading. In the View menu of any list, and as columns on a board",
+  "New in Tasks: Take out of its project. In the menu of a task. No project is now the first choice when you move one",
+  "New in Notes: Three panes. Click a note and it opens beside your notes, so you can go through them with the mouse or the arrow keys",
+  "New in Notes: Zen mode. Only the note, with no sidebar and no panels. Escape brings everything back",
+  "New in Notes: Share by link. Anyone with the link can read that one note. You can stop at any time",
+  "New in Notes: Sort your notes. By last edited, newest, oldest or name, under the View button",
+  "New in Notes: Pop out from the list. Point at a note and press the window sign",
+  "Improved in Design: Liquid Glass icon. Yuki’s eye in real glass on macOS 26 and later. It comes with the newest Mac app, installed by hand",
+  "Improved in Design: Quieter scrollbars. They show only where your pointer is",
+  "Fixed in Tasks: Heading sign. It is an H now",
+  "Fixed in Tasks: Date picker edges. The top has room around it, and nothing scrolls sideways",
+  "Fixed in Design: Signs in the sidebar. Projects, Filters, Tags and More have theirs on the computer too"
  ]
 }

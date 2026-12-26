@@ -1,18 +1,14 @@
 {
- "v": "0.42.0",
+ "v": "0.43.0",
  "needs": 3,
- "sha256": "486066eefb749d73f91a0d135fef365e6fd3f12b5e5bb8f13f2c6fc4ccc2542b",
- "sig": "MEQCID+Pw9CU2z2pMQGhfAjzulTYjIMVfvDFE2gowoA4coTjAiBCZdvoOX6SCHp+W+4N3yNz9fgkUKwGC8bBs/nczQP0ng==",
+ "sha256": "73747a684354b9d2af79c083e5345d626c26ba9843fb9bec8bd7dbf997d63225",
+ "sig": "MEUCIQDU5GFECFJVwxdP0oSAz4jrxBBck61o4uxNWtMvX4f4XQIgEfFQphzgQ7DOw68teMuZuLztokdLE8P9NBr/KiQq+lo=",
  "notes": [
-  "See your linked notes as a map, beside Cards, List and By day. Notes with more links are bigger, and a thick line means one note is inside another",
-  "Tap a note on the map to bring what it is linked to closer, and tap again to open it",
-  "Point at a note on the map to light what it is linked to, click to open it, or walk between notes with the arrow keys",
-  "Change your password in Settings, under Account and sync. The app itself has to be 0.42 or newer for this",
-  "A photo you remove, or whose note you empty from the Trash, is now deleted online too, about an hour later. This also needs the 0.42 app",
-  "Upcoming is calmer: each day has a small plus beside its date",
-  "Lists of notes show the words of a table, not its marks",
-  "Buttons that choose between a few things look the same everywhere, and small ones are easier to tap",
-  "On narrow phones, titles, the bar and buttons no longer run into each other or off the edge",
-  "Opening a note no longer shows the brackets round a link until you write there"
+  "Manage tags: rename, join or delete a tag on every task and note at once. Hold or right-click a tag, or choose Edit beside the tags in Notes",
+  "Archive a note from its menu to take it out of your lists and keep it. A search still finds it",
+  "Yuki on Home knows the time and how your day is going. By day she is up and has visitors, she waits with you before something starts, plays when all is done, and sleeps at night",
+  "Tap the ground on Home to throw the ball",
+  "Only the sun and its path open Today. A tap beside them no longer does",
+  "One button in Notes for how they are shown, with the size of the cards inside it"
  ]
 }

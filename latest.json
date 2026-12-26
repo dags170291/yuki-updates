@@ -1,20 +1,10 @@
 {
- "v": "0.45.0",
+ "v": "0.45.1",
  "needs": 3,
- "sha256": "34df5c8d2cb22ea297344026e07e0b1192111347da0e82aa2a29d12038248285",
- "sig": "MEYCIQDYupMlEL3jbdIqih84VH7a+wNm048NPRrMy+iJuTecuQIhAOVqp2ICNduwDA5SqyymLSBoen+OEVmhhHELXur1dPGc",
+ "sha256": "01f6495f7a5d47af6b3e85558ee03523b44d7fc99869aba64f6e36594b97a92d",
+ "sig": "MEQCIF4dApTWGPf1Pp+LUCmY28cbh2qyeBAp/ak85WcSqdWcAiA0CyWt8rTKn03wcDKqipCfs/fsl3FBVO4fvsMJi2qVYQ==",
  "notes": [
-  "New in Links: Link cards. A link on a line of its own shows the page’s name, a sentence and a picture, in notes, tasks and projects",
-  "New in Links: Links with names. Inside a sentence a link shows the name of the page instead of its address. Hold or right-click it to make it a card, or to name it yourself",
-  "New in Notes: Seven kinds of bullets. Dot, dash, arrow, star, ring, diamond and square. Press a bullet to change its whole list",
-  "New in Notes: Lists that count in letters. Choose a, b, c or i, ii, iii beside 1, 2, 3. The next step writes itself",
-  "New in Notes: Four sizes of heading. Large, medium, small and a label, from the T under a note",
-  "New in Notes: Headings with a look. Plain, with a line, in colour or on a band. It is under Letters in Page style",
-  "New in Settings: Start fresh. Clear your tasks, projects, notes, goals or habits, one kind at a time or all at once. It is in Settings under Backup and import, and you can undo it",
-  "Improved in Design: A layout for each device. The phone and the Mac remember their own layout for every list, so a board on one can be a list on the other",
-  "Improved in Projects: Icons in areas. Projects show their own icon in an area, with how far along they are at the end",
-  "Improved in Updates: Clearer updates. New, improved and fixed each have a section, with the topics in bold. Update now is above the list",
-  "Fixed in Notes: Numbered lists. The second line of a step begins right under the first, also after 10",
-  "Fixed in Projects: Paper on a project page. It covers the whole page, and the tabs take its colour"
+  "Improved in Home: Icons for headings. Projects, Filters and Tags have an icon like your areas do, and every name on Home lines up",
+  "Improved in Home: Lists under their heading. Projects, filters and tags stand one step in, so you can see what belongs where"
  ]
 }

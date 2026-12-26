@@ -1,10 +1,13 @@
 {
- "v": "0.40.2",
+ "v": "0.41.0",
  "needs": 3,
- "sha256": "5805be7debbc26b235defc55c56313ccd086cea406e2863bc712b85770f18cdc",
- "sig": "MEUCIQCD8SSOcldBGbKnhPYgfTUI3zpm77XAzXA4tZV5bVY4+QIgfq9DWfbn2mKktcmUKwvSktR1cOAi9p7/vxN7E+p45TM=",
+ "sha256": "40cc5cfdb7636aae1c2063fa7139e6492e1765fd6ef3a6999ace40a6c30712da",
+ "sig": "MEYCIQDw0qrVAzfVx7VVl+KlVwA61o5qY+yY61qmFskaoBZ4hwIhAIlBLgDEMgdtOH8XfIzyBHMU5+VfRR9+P5MJKZfb43j/",
  "notes": [
-  "The sidebar, tips, menus and the list of shortcuts all show the same shortcut for an action, such as ⌘F for Search",
-  "Where an action has more than one, the list says “or” between them, with the main one first"
+  "Start with # and the line becomes a heading as you type. Add it, and the box stays open for the first task under it",
+  "Put # in front of a task you already have to turn it into a heading",
+  "Projects have a sign of their own now: type +Teaching instead of #Teaching. # is only for headings",
+  "Filters you saved with # keep working",
+  "A task no longer slides sideways a little"
  ]
 }

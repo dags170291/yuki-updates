@@ -1,11 +1,9 @@
 {
- "v": "0.49.0",
+ "v": "0.49.1",
  "needs": 3,
- "sha256": "2147757ea930a988fd50cacadd0153600849f0eb10762bd0b45f564dd6db6a1d",
- "sig": "MEYCIQDF3PNLuMlkax2CRUrx8lodIFcCbIacbrKU+d3gsl8JZQIhAKnZjn3IvIN2EoKAgv+2kty4yYK+ZQPJ9hH1y7/OzG6r",
+ "sha256": "4eae8fe6ab9417dd60e26a3b05c01eeef4b4917a368e35fc77c8f1f346ff94ba",
+ "sig": "MEUCIQC4k7dASh9krBhUezGnNrTOzj4ek7XVKbQNqssmDSmzgQIgCPaPheMv2Pji/OLx6wEjbOiIQ58x0+N8FvDU/r5CYtc=",
  "notes": [
-  "New in Settings: Reminder sounds. Short calm tones, and real dogs that bark and howl, under Settings, Notifications. Tap one to hear it and keep it",
-  "New in Settings: A sound for each kind. Tasks and timers, habits, and your daily plan can each sound different, or make no sound at all",
-  "Improved in Design: Icon follows your Mac. Dark, clear and tinted icons now suit Yuki too. It comes with the newest Mac app, installed by hand"
+  "Fixed in Home: Navigation bar. It fills the space up to the add button, so there is no gap between them"
  ]
 }

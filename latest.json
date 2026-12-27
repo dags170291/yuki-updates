@@ -1,9 +1,9 @@
 {
- "v": "0.49.1",
+ "v": "0.49.2",
  "needs": 3,
- "sha256": "4eae8fe6ab9417dd60e26a3b05c01eeef4b4917a368e35fc77c8f1f346ff94ba",
- "sig": "MEUCIQC4k7dASh9krBhUezGnNrTOzj4ek7XVKbQNqssmDSmzgQIgCPaPheMv2Pji/OLx6wEjbOiIQ58x0+N8FvDU/r5CYtc=",
+ "sha256": "84f5cdc4d4b9c1e1405f0dfe25f893bd71bd2bcb98db18fe3a1e5926a0730373",
+ "sig": "MEYCIQDlCEnSadKoPdQTzLIbtuMW2Y3Pw50dApDh/4KGljegrAIhAMPtSGxaWI7i3QtNqxSD6NsHRL1SltjneYeyqNCG4k+9",
  "notes": [
-  "Fixed in Home: Navigation bar. It fills the space up to the add button, so there is no gap between them"
+  "Fixed in Home: Navigation bar. Smaller, in the middle, and with the add button right beside it"
  ]
 }

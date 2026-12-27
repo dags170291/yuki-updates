@@ -1,10 +1,46 @@
 {
- "v": "0.52.0",
- "needs": 3,
- "sha256": "be94a9cac424fecc1d49713d31e9540a91a02b1c51278d484e09af6c63bfbb50",
- "sig": "MEQCIH7aAvJxxEtQT+hB9d7j0r/7wtJAESbm9Y3E1nnoqIjYAiBj1wWTrp5Ig0dDCwn4PokE7jJfq4ukVPNk8S0sAelveg==",
+ "v": "0.53.0",
+ "needs": 4,
+ "sha256": "281688cef01a4e2e1e1572d1121ce9d4205d08bb0d9a72cdb53e390c59c51958",
+ "sig": "MEYCIQC6YYNRtToKZNnkgbUMgbFvgFPw9fI8/vClwbWcAVm+LQIhAOJLRuWYX7UXOBEjFf7HrlSp9fe1lA6v4bHxVefpAIuR",
  "notes": [
-  "New in Design: Icons for filters. Each filter can have its own icon and colour. Open the filter and press the icon beside its name, or choose one while you make it",
-  "Fixed in Tasks: The bar in a task. It has the size and place of the main bar now, with the round button right beside it"
- ]
+  "Improved in Updates: Everything comes by itself. Widgets, reminder sounds and the app itself now come with an update, like the rest always did. Press Update and Yuki does it, with nothing to download. This one is the last to install by hand"
+ ],
+ "app": {
+  "v": "0.53.0",
+  "android": {
+   "file": "yuki-app-0.53.0.apk",
+   "size": 2845308,
+   "sha256": "d3dbd3e8b3b2286e9dd89c7e5df6fadd9cf224c19c2119970d63b9724d92be61",
+   "sig": "MEQCIDiZetMPXCPJiqCJRgF9kAXZc6uAQFR+5fiGb4zk05SPAiAPsDsDnsZ8979cnD62xorQJZD5Zi4mqfdz/X491VhKlA=="
+  },
+  "mac": {
+   "engine": "45.8.2",
+   "files": [
+    {
+     "file": "yuki-mac-0.53.0.txz.0",
+     "size": 6006864,
+     "sha256": "14d935c7d3dee374d8fef41be767548ded605fdb3fc2005389e5e97775bc40dc"
+    }
+   ],
+   "engineFiles": [
+    {
+     "file": "yuki-engine-45.8.2.txz.0",
+     "size": 40000000,
+     "sha256": "05987a51d7c55f2e4beafe88dda8ada6537d0c54ed592223000659156fe1ae2c"
+    },
+    {
+     "file": "yuki-engine-45.8.2.txz.1",
+     "size": 40000000,
+     "sha256": "80699b155d836bfddbae1cee7408a857ab94f690de36fa19a11ea9d92ccaa4f7"
+    },
+    {
+     "file": "yuki-engine-45.8.2.txz.2",
+     "size": 4955936,
+     "sha256": "e4d908d80f5a24d77a6d415d4a0a7a09af4c4146bfda6632f4eb6cd8251844a9"
+    }
+   ],
+   "sig": "MEYCIQDrC2M6lndTryPWA/dYvhxKDwEVqVAdV+SDAEE2v26T6wIhAOGdN2QMJhgpz510K/6//l5BIlSXo/wsJgTOZOpwrDxE"
+  }
+ }
 }

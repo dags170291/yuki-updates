@@ -1,9 +1,13 @@
 {
- "v": "0.50.0",
+ "v": "0.51.0",
  "needs": 3,
- "sha256": "ed241489bdd105eea5984d94802ea81845a13b7db02bfb3f160676dd9d462e05",
- "sig": "MEUCIQC4YLx+E52fON5mGS24YSCaOwmQQCbVYmivfnMCw6ha8AIgI4xBZQwBNWzt4/s//mW+6l3Z81ZThDNULBxf1NMVnl4=",
+ "sha256": "4295df5482991832ab6aa88d1d5f486b8c31886ccbab3055bdf44cdca95440b9",
+ "sig": "MEUCIExOYK67Tc6ucyNBPov1cIdJOQmWmGWjvMm/hOlTueDWAiEA5aKTzKH5+WBfj0TmpvVUW5nOJ+jQjZHfROWSavs43yY=",
  "notes": [
-  "New in Settings: Yuki and Halo as reminder sounds. Their own barks, recorded at home, under Settings, Notifications, Reminder sounds. Reminders ring with them once this Yuki is installed by hand"
+  "New in Tasks: Link a note from a task. The line sits right under the name of the task. When a note sounds like the task, such as Groceries for a grocery trip, Yuki offers it by name and one tap links it",
+  "New in Notes: Link a task from a note. A button at the top of every note finds a task you already have, or starts a new one. It lights up once the note has a task",
+  "New in Tasks: Open the note from the list. A task shows the name of its linked note under it. Tap the name to go straight there",
+  "Improved in Tasks: What is left to tick. A linked note says on the task how many of its boxes are still open",
+  "Fixed in Notes: Repeating tasks in a note. Their finished rounds no longer pile up under the note. They stay in the Logbook"
  ]
 }

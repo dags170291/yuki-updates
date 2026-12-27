@@ -1,23 +1,11 @@
 {
- "v": "0.48.0",
+ "v": "0.49.0",
  "needs": 3,
- "sha256": "9fe63b4ace41b05ab6d839117a3e2130b663397ca5f6b97e4bc8de2c75cbfa91",
- "sig": "MEYCIQDloDoRYPdEzIgCZNx44uLkYcQmENuygxZC6+K/uKtVCAIhALKiAXy1ihIRwIFiiasbLOMTKKYEDM/AqgZWYuukyorL",
+ "sha256": "2147757ea930a988fd50cacadd0153600849f0eb10762bd0b45f564dd6db6a1d",
+ "sig": "MEYCIQDF3PNLuMlkax2CRUrx8lodIFcCbIacbrKU+d3gsl8JZQIhAKnZjn3IvIN2EoKAgv+2kty4yYK+ZQPJ9hH1y7/OzG6r",
  "notes": [
-  "New in Settings: Search settings. Type what you are after in Settings, in the command menu or in Search, and Yuki opens the page and points at the row",
-  "New in Settings: Tags have a page. Rename, join and delete tags under Settings, Tags",
-  "New in Tasks: Repeat in the date picker. A Repeat row under the time, with the usual choices for that day. You can also type it, such as repeat first Sunday of every month",
-  "New in Tasks: Sort and group by heading. In the View menu of any list, and as columns on a board",
-  "New in Tasks: Take out of its project. In the menu of a task. No project is now the first choice when you move one",
-  "New in Notes: Three panes. Click a note and it opens beside your notes, so you can go through them with the mouse or the arrow keys",
-  "New in Notes: Zen mode. Only the note, with no sidebar and no panels. Escape brings everything back",
-  "New in Notes: Share by link. Anyone with the link can read that one note. You can stop at any time",
-  "New in Notes: Sort your notes. By last edited, newest, oldest or name, under the View button",
-  "New in Notes: Pop out from the list. Point at a note and press the window sign",
-  "Improved in Design: Liquid Glass icon. Yuki’s eye in real glass on macOS 26 and later. It comes with the newest Mac app, installed by hand",
-  "Improved in Design: Quieter scrollbars. They show only where your pointer is",
-  "Fixed in Tasks: Heading sign. It is an H now",
-  "Fixed in Tasks: Date picker edges. The top has room around it, and nothing scrolls sideways",
-  "Fixed in Design: Signs in the sidebar. Projects, Filters, Tags and More have theirs on the computer too"
+  "New in Settings: Reminder sounds. Short calm tones, and real dogs that bark and howl, under Settings, Notifications. Tap one to hear it and keep it",
+  "New in Settings: A sound for each kind. Tasks and timers, habits, and your daily plan can each sound different, or make no sound at all",
+  "Improved in Design: Icon follows your Mac. Dark, clear and tinted icons now suit Yuki too. It comes with the newest Mac app, installed by hand"
  ]
 }

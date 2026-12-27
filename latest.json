@@ -1,13 +1,10 @@
 {
- "v": "0.51.0",
+ "v": "0.52.0",
  "needs": 3,
- "sha256": "4295df5482991832ab6aa88d1d5f486b8c31886ccbab3055bdf44cdca95440b9",
- "sig": "MEUCIExOYK67Tc6ucyNBPov1cIdJOQmWmGWjvMm/hOlTueDWAiEA5aKTzKH5+WBfj0TmpvVUW5nOJ+jQjZHfROWSavs43yY=",
+ "sha256": "be94a9cac424fecc1d49713d31e9540a91a02b1c51278d484e09af6c63bfbb50",
+ "sig": "MEQCIH7aAvJxxEtQT+hB9d7j0r/7wtJAESbm9Y3E1nnoqIjYAiBj1wWTrp5Ig0dDCwn4PokE7jJfq4ukVPNk8S0sAelveg==",
  "notes": [
-  "New in Tasks: Link a note from a task. The line sits right under the name of the task. When a note sounds like the task, such as Groceries for a grocery trip, Yuki offers it by name and one tap links it",
-  "New in Notes: Link a task from a note. A button at the top of every note finds a task you already have, or starts a new one. It lights up once the note has a task",
-  "New in Tasks: Open the note from the list. A task shows the name of its linked note under it. Tap the name to go straight there",
-  "Improved in Tasks: What is left to tick. A linked note says on the task how many of its boxes are still open",
-  "Fixed in Notes: Repeating tasks in a note. Their finished rounds no longer pile up under the note. They stay in the Logbook"
+  "New in Design: Icons for filters. Each filter can have its own icon and colour. Open the filter and press the icon beside its name, or choose one while you make it",
+  "Fixed in Tasks: The bar in a task. It has the size and place of the main bar now, with the round button right beside it"
  ]
 }

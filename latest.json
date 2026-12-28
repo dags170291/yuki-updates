@@ -1,10 +1,10 @@
 {
- "v": "0.53.0",
+ "v": "0.53.1",
  "needs": 4,
- "sha256": "281688cef01a4e2e1e1572d1121ce9d4205d08bb0d9a72cdb53e390c59c51958",
- "sig": "MEYCIQC6YYNRtToKZNnkgbUMgbFvgFPw9fI8/vClwbWcAVm+LQIhAOJLRuWYX7UXOBEjFf7HrlSp9fe1lA6v4bHxVefpAIuR",
+ "sha256": "e5f664c71e217804ffaa73bbce4bbbf31ab76d9227e4fc3692ae8000187bf926",
+ "sig": "MEUCIBYXSfyD9UVN6uNrpqfkW7kWQF27ZnIlFasfON19ZpWMAiEAxj5rli3zNVrSJGCP6weqTD6FgR0ZLIt0Y3pRU/4yF8w=",
  "notes": [
-  "Improved in Updates: Everything comes by itself. Widgets, reminder sounds and the app itself now come with an update, like the rest always did. Press Update and Yuki does it, with nothing to download. This one is the last to install by hand"
+  "Fixed in Tasks: Subtasks in a project. On the Home tab of a project and on boards they looked like one long list. Each level now stands further in than the task it belongs to"
  ],
  "app": {
   "v": "0.53.0",

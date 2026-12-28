@@ -1,10 +1,10 @@
 {
- "v": "0.53.1",
+ "v": "0.53.2",
  "needs": 4,
- "sha256": "e5f664c71e217804ffaa73bbce4bbbf31ab76d9227e4fc3692ae8000187bf926",
- "sig": "MEUCIBYXSfyD9UVN6uNrpqfkW7kWQF27ZnIlFasfON19ZpWMAiEAxj5rli3zNVrSJGCP6weqTD6FgR0ZLIt0Y3pRU/4yF8w=",
+ "sha256": "f60c3309d5b5a4ed2abc0be6de19a72030bb0436ef255babcefb85e3f7ee8225",
+ "sig": "MEUCIQDtqSSYJl0zsXRs+s/yhrB4RRni+EtsXD+7T6FkVqJdHwIgPlOJUAdsXJBPaRcwZvFg7xMgVHujUdMBK6t5cJwH0mM=",
  "notes": [
-  "Fixed in Tasks: Subtasks in a project. On the Home tab of a project and on boards they looked like one long list. Each level now stands further in than the task it belongs to"
+  "Fixed in Design: Edit sidebar. The switches were pressed against the edge of pale blocks. The blocks are gone, and everything ends on one line"
  ],
  "app": {
   "v": "0.53.0",

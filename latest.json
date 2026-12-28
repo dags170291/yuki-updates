@@ -1,26 +1,26 @@
 {
- "v": "0.53.2",
+ "v": "0.54.0",
  "needs": 4,
- "sha256": "f60c3309d5b5a4ed2abc0be6de19a72030bb0436ef255babcefb85e3f7ee8225",
- "sig": "MEUCIQDtqSSYJl0zsXRs+s/yhrB4RRni+EtsXD+7T6FkVqJdHwIgPlOJUAdsXJBPaRcwZvFg7xMgVHujUdMBK6t5cJwH0mM=",
+ "sha256": "81f2709c925416af2fc4172a0435d5d1f56b005c5c0d5dd0205ef6848b349b07",
+ "sig": "MEYCIQCMv6EJWYaCRsG8Gr49eY58MRuCv3ptNTiKVjdhJGF2BgIhAJ2CkXvWBQWw4w8V3mz6baRG6p/o2KskXuOoT2rTspb9",
  "notes": [
-  "Fixed in Design: Edit sidebar. The switches were pressed against the edge of pale blocks. The blocks are gone, and everything ends on one line"
+  "New in Your dogs: A dog while it loads. When Yuki starts, the dog you chose crosses the screen with her nose in the grass, then trots off as your tasks appear"
  ],
  "app": {
-  "v": "0.53.0",
+  "v": "0.54.0",
   "android": {
-   "file": "yuki-app-0.53.0.apk",
-   "size": 2845308,
-   "sha256": "d3dbd3e8b3b2286e9dd89c7e5df6fadd9cf224c19c2119970d63b9724d92be61",
-   "sig": "MEQCIDiZetMPXCPJiqCJRgF9kAXZc6uAQFR+5fiGb4zk05SPAiAPsDsDnsZ8979cnD62xorQJZD5Zi4mqfdz/X491VhKlA=="
+   "file": "yuki-app-0.54.0.apk",
+   "size": 2927443,
+   "sha256": "7f8e4c5be2cd0109052a4b0b56bfbde7cf9c3315cfb28da4c1549874e190e4f9",
+   "sig": "MEUCIBAHEi6tqgtXeYvI5zF0XGjYjwOn7qJTJd2GPTZPy1/5AiEAhMI/k5F0Klz03I7Re4tStRQa0ogfqBthPSEMtwLzoOg="
   },
   "mac": {
    "engine": "45.8.2",
    "files": [
     {
-     "file": "yuki-mac-0.53.0.txz.0",
-     "size": 6006864,
-     "sha256": "14d935c7d3dee374d8fef41be767548ded605fdb3fc2005389e5e97775bc40dc"
+     "file": "yuki-mac-0.54.0.txz.0",
+     "size": 6015720,
+     "sha256": "34984c41415d654acdcff537abf7fb7700db1ea10d2699ba924094a65f144955"
     }
    ],
    "engineFiles": [
@@ -40,7 +40,7 @@
      "sha256": "e4d908d80f5a24d77a6d415d4a0a7a09af4c4146bfda6632f4eb6cd8251844a9"
     }
    ],
-   "sig": "MEYCIQDrC2M6lndTryPWA/dYvhxKDwEVqVAdV+SDAEE2v26T6wIhAOGdN2QMJhgpz510K/6//l5BIlSXo/wsJgTOZOpwrDxE"
+   "sig": "MEQCIGjA+T+9kuZcgjKZkFRC9dd4Ee3qezfDtLxo2DyFAcoSAiB31tv1rPnbqbgKoTfpXcVQXT8VfK0pWcn+QV7qysjZwg=="
   }
  }
 }

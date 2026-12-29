@@ -1,27 +1,10 @@
 {
- "v": "0.56.0",
+ "v": "0.56.1",
  "needs": 4,
- "sha256": "7028037a60575eac22e1b6e581ef28f7d2469f17352d2f52a6543d555e7b2bd3",
- "sig": "MEUCIQDPeQB34Zv3NlOw0sZvMb96w8kgdIUJ25kCF/N9nSKI5wIgWsP4QIZuyCoLmo7AEWoEEKODGJHC7JuStx9AGS1E2+8=",
+ "sha256": "c3d3cd6120050559b00067b07dc12ce0551af59fae336b937c450895baaae5bb",
+ "sig": "MEUCIHvN35VPZdBh5KSmp/gSiJTwm+Wb9W3JAFkk5ASxLjUuAiEA/ysGACIygywN66rl3dj9oRwNumo/mdCEsP4V4i/Zedg=",
  "notes": [
-  "New in Tasks: A task on several days. Spread a big job over the days you choose, each with its own time. Type “write report monday wednesday 2pm friday”, or turn on Several days where you pick a date",
-  "New in Tasks: The line of days. The page of the task shows all its days in a row. Tick one, press it to change it, or add another with the plus",
-  "New in Tasks: Done for the day. A tick finishes that day and leaves the task and its subtasks open for the next. The last day completes it",
-  "New in Tasks: A place for the Trash. Deleted tasks and notes have their own page, sorted by the day they went. Put each one back, or delete it for good",
-  "New in Calendar: A block for each day. Every day of the task stands in the calendar and in Upcoming. Moving one leaves the others where they are",
-  "New in Calendar: Calendar page. The calendar is a page of its own now, in the sidebar and on Home, with your days, weeks and months",
-  "New in Calendar: Year view. See the whole year at once. The fuller a day, the stronger its colour, and a dot marks a deadline",
-  "New in Calendar: Calendar on the bar. Hold the bar at the bottom to edit it, then add Calendar",
-  "New in Calendar: Countdown to special days. See how many days are left until a birthday or a trip, or how many it has been since a day that mattered. A day can come back every week, month or year",
-  "New in AI apps: Several days for AI apps. An app you connected can plan a task on several days and finish one day at a time",
-  "New in Goals and habits: Active and archived habits. Archive a habit you are done with. It leaves Today, stops reminding you, and keeps its history until you make it active again",
-  "New in Goals and habits: Progress of your habits. See every habit side by side for a week or a month, or read a record of what you did each day",
-  "New in Goals and habits: Sections for habits. Group them, such as Morning and Evening",
-  "New in Settings: Habit settings. Put what is left to do first, choose the sound, and choose whether habits show in Today and in the next 7 days",
-  "New in Notifications: Quiet days. The reminders to plan and review your day can stay away on weekends, on public holidays, and on days you choose. Reminders on tasks and habits still ring",
-  "Improved in Tasks: Emptying the Trash. Yuki says what will go and asks first",
-  "Improved in Tasks: Upcoming as a list. It is a list of tasks like the others, so you can sort and group it, or show it as a board with a column for each day",
-  "Fixed in Tasks: Tasks you put back. A task whose project was deleted now shows in the Inbox"
+  "Fixed in Calendar: Day view. The bar at the top shows the whole week, with your day marked and a dot on days that have something planned. Tap a day to go there, or swipe the bar for another week"
  ],
  "app": {
   "v": "0.54.0",

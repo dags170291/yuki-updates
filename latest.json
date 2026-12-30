@@ -1,10 +1,15 @@
 {
- "v": "0.56.1",
+ "v": "0.57.0",
  "needs": 4,
- "sha256": "c3d3cd6120050559b00067b07dc12ce0551af59fae336b937c450895baaae5bb",
- "sig": "MEUCIHvN35VPZdBh5KSmp/gSiJTwm+Wb9W3JAFkk5ASxLjUuAiEA/ysGACIygywN66rl3dj9oRwNumo/mdCEsP4V4i/Zedg=",
+ "sha256": "6a5d76df213efc5d866bbd7690154d1999da43b05e0b95ac97c3c0affb5c0497",
+ "sig": "MEUCIQDrLZCz9YCj51BXIGBz1zjKiNDTISI/8nFjTn3enyTIlQIgZZgvKuFasSvkEuo7DiUgfrVMmzL3HaqlcjguHruGNxo=",
  "notes": [
-  "Fixed in Calendar: Day view. The bar at the top shows the whole week, with your day marked and a dot on days that have something planned. Tap a day to go there, or swipe the bar for another week"
+  "New in Tasks: Postpone. Hold or right-click a task and choose Postpone: this evening, tomorrow, the weekend, next week, or a day you pick. It says so when that is past the deadline",
+  "New in Tasks: Repeating tasks keep their days. Another day for a task that repeats is for this time only. The one after comes on the day it always would have",
+  "New in Tasks: Skip this one. Leave out one round of a repeating task. It comes back on its next day and is not counted as done",
+  "New in Tasks: Only this time. Pick another day for a repeating task and turn this off to move the whole repeat with it",
+  "New in Tasks: The rest comes along. Postpone one day of a task on several days, or that day and all the days after it",
+  "Improved in Settings: Postpone with a swipe. Choose Postpone for a swipe to the left or right, under Swiping"
  ],
  "app": {
   "v": "0.54.0",

@@ -1,15 +1,10 @@
 {
- "v": "0.57.0",
+ "v": "0.57.1",
  "needs": 4,
- "sha256": "6a5d76df213efc5d866bbd7690154d1999da43b05e0b95ac97c3c0affb5c0497",
- "sig": "MEUCIQDrLZCz9YCj51BXIGBz1zjKiNDTISI/8nFjTn3enyTIlQIgZZgvKuFasSvkEuo7DiUgfrVMmzL3HaqlcjguHruGNxo=",
+ "sha256": "70600bf28cbf4f32e4cefc7a16ac20d40231334ace24a6bc1e245f3ebc89da37",
+ "sig": "MEYCIQCNyCby1fahZAMxJ+8q/KaMp5aNfh5TyMGDwN9j9eUBWgIhANiW38yxinK75PGhbsnDlNYScOBbuEnb8kVKfS8O87js",
  "notes": [
-  "New in Tasks: Postpone. Hold or right-click a task and choose Postpone: this evening, tomorrow, the weekend, next week, or a day you pick. It says so when that is past the deadline",
-  "New in Tasks: Repeating tasks keep their days. Another day for a task that repeats is for this time only. The one after comes on the day it always would have",
-  "New in Tasks: Skip this one. Leave out one round of a repeating task. It comes back on its next day and is not counted as done",
-  "New in Tasks: Only this time. Pick another day for a repeating task and turn this off to move the whole repeat with it",
-  "New in Tasks: The rest comes along. Postpone one day of a task on several days, or that day and all the days after it",
-  "Improved in Settings: Postpone with a swipe. Choose Postpone for a swipe to the left or right, under Swiping"
+  "Fixed in Tasks: The bar on the phone. The bar, the add button and messages could stay halfway up the screen after the keyboard had closed. They go back down by themselves"
  ],
  "app": {
   "v": "0.54.0",
